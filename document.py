@@ -79,7 +79,7 @@ Each real-data shock uses last available observations on or before the stated wi
 
 Central differences compute gradient and full Hessian. Key-rate DV01 is minus the rate gradient times a basis point, reported in USD. FX delta is USD PV per unit of USD-per-foreign spot, also reported as P&L for a percentage spot move. Currency convexity is the sum of the within-currency Hessian block, with a standardized move P&L. Quadratic explain includes cross-rate and rate/FX effects. Each cross-term is shared equally by its two factors, so factor contributions sum exactly to the sensitivity explain. Unexplained P&L is reported separately, not allocated as though explained.
 
-Limit utilization uses absolute signed net exposures, individual key rates, FX move P&L and nonnegative scenario losses. Limits are hypothetical governance examples. Offsetting positions can reduce net utilization; this is not a gross-exposure control.
+Limit utilization uses absolute signed net exposures, individual key rates, FX move P&L and nonnegative scenario losses. Limits are hypothetical governance examples. Offsetting positions can reduce net utilization; this is not a gross-exposure control. The EUR and JPY zero rates are shocked without a floor, so a severe scenario can push them negative (the 2008 case takes the JPY one-year rate to about -0.16%), and no check flags this.
 
 ## Status
 Built and locally verified with deterministic outputs and passing pricing and attribution tests. Reports contain instrument PV, key-rate ladder, FX delta, convexity, the portfolio Hessian, scenario calibration, instrument P&L explain, factor contribution, scenario summary and limit utilization.
