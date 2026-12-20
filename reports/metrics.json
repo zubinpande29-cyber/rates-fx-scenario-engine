@@ -1,0 +1,36 @@
+{
+  "position_count": 8,
+  "base_pv_usd": 24661671.747297302,
+  "net_dv01_usd": -16836.136162294948,
+  "limit_breaches": 9,
+  "max_absolute_residual_usd": 155227.96261774187,
+  "scenarios": [
+    {
+      "full_pnl": -2058467.5394637322,
+      "linear_pnl": -1694816.987281776,
+      "quadratic_pnl": -333790.7968554113,
+      "explained_pnl": -2028607.7841371873,
+      "residual": -29859.755326544677,
+      "scenario": "2008_event",
+      "relative_residual": 0.014505817922357755
+    },
+    {
+      "full_pnl": -597690.839725977,
+      "linear_pnl": -526449.6118033286,
+      "quadratic_pnl": -68341.33564668431,
+      "explained_pnl": -594790.9474500128,
+      "residual": -2899.8922759641987,
+      "scenario": "March_2020_event",
+      "relative_residual": 0.004851826535092475
+    },
+    {
+      "full_pnl": 1753151.06971516,
+      "linear_pnl": 2768086.54646643,
+      "quadratic_pnl": -1170163.4393690121,
+      "explained_pnl": 1597923.1070974185,
+      "residual": 155227.96261774187,
+      "scenario": "2022_event",
+      "relative_residual": 0.08854226272865479
+    }
+  ]
+}

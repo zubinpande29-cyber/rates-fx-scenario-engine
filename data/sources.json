@@ -1,0 +1,34 @@
+{
+  "offline_run": true,
+  "network_downloads_attempted": false,
+  "reason": "Cached files reused; no downloads were made in this build.",
+  "downloads": [],
+  "cached_sources": [
+    {
+      "file": "usd_1y_cached.csv",
+      "source_url": "https://fred.stlouisfed.org/graph/?id=DGS1",
+      "series": "DGS1, daily one-year Treasury constant maturity yield, percent",
+      "local_origin": "../FX_Forward_Exposure_Netting_CVA/data/DGS1.csv",
+      "download_date": null,
+      "cache_copy_date": "2026-12-20",
+      "provenance_caveat": "Original download date and request URL not preserved in source folder. URL is canonical source, not a verified original request.",
+      "sha256": "bc4209bf7af0b4af41729ae2d3387fad2c0cafa51bedd6cbbec00adeae3af3cd"
+    },
+    {
+      "file": "eurusd_cached.csv",
+      "source_url": "https://query2.finance.yahoo.com/v8/finance/chart/EURUSD=X?range=max&interval=1d",
+      "series": "Yahoo EURUSD=X daily Close, USD per EUR",
+      "local_origin": "../VaR_Validation_Suite_FHS/data/EURUSD_X.csv",
+      "download_date": null,
+      "cache_copy_date": "2026-12-20",
+      "provenance_caveat": "Original download date and request URL not preserved in source folder. URL is canonical source, not a verified original request.",
+      "sha256": "5b6709833e4a423712abcc809cf32ab54f58ec758edbe6b3d48d1b3c6e1ad0d5"
+    }
+  ],
+  "hypothetical_inputs": [
+    "All positions, base zero curves, base FX spots and limits",
+    "Parallel application of observed USD one-year yield change to every USD node",
+    "EUR and JPY rate multipliers and JPY/USD scenario returns"
+  ],
+  "download_policy": "Optional download_data.py saves raw Treasury CSV and Yahoo JSON; it does not replace the cached calibration inputs automatically."
+}

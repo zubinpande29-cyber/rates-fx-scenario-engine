@@ -1,0 +1,9 @@
+id,kind,ccy,notional,maturity,coupon,fixed,strike
+USD_bond,bond,USD,8000000.0,7.0,0.035,0.0,0.0
+USD_swap,swap,USD,12000000.0,10.0,0.0,0.032,0.0
+EUR_bond,bond,EUR,8000000.0,7.0,0.035,0.0,0.0
+EUR_swap,swap,EUR,12000000.0,10.0,0.0,0.032,0.0
+JPY_bond,bond,JPY,1200000000.0,7.0,0.035,0.0,0.0
+JPY_swap,swap,JPY,1800000000.0,10.0,0.0,0.032,0.0
+EUR_forward,forward,EUR,-5000000.0,2.0,0.0,0.0,1.09
+JPY_forward,forward,JPY,900000000.0,1.0,0.0,0.0,0.006756756756756757
